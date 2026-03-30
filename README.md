@@ -9,6 +9,12 @@ Antes de ejecutar la aplicación, es necesario tener instalado:
 * **Microsoft SQL Server** (Instancia local)
 * Librería **pyodbc**: se instala ejecutando `pip install pyodbc`
 
+## 👥 Equipo de Desarrollo
+
+* Juan Daniel Correa
+* Jonathan David Herrera
+* Miguel Angel Rosales
+  
 ### 🔑 Configuración del Primer Acceso (Login)
 Como las tablas se crean vacías, el sistema no te permitirá entrar hasta que exista al menos un empleado registrado. Ejecuta el siguiente comando en una **New Query** de SQL Server para crear tu usuario administrador:
 
@@ -31,10 +37,3 @@ En TODOS los archivos .py, asegúrate de que la cadena de conexión coincida con
 
 Python
 'DRIVER={SQL Server};SERVER=ASUS-MR;DATABASE=PapeleriaStewie;Trusted_Connection=yes;'
-
-
-## 👥 Equipo de Desarrollo
-
-* Juan Daniel Correa
-* Jonathan David Herrera
-* Miguel Angel Rosales
